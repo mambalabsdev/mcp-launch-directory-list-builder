@@ -206,7 +206,7 @@ server.registerTool(
       "Build a ranked list of places to submit a product launch: startup directories, product launch sites, newsletters, communities, subreddits, marketplaces, press and review pages, and optionally curated GitHub lists. Describe the product and each row comes back with the submission link, price, dofollow or nofollow, audience, rules, and a fit score, checked live today (up, moved, parked, gone, login first, submit form, prices shown, newest date on the page) and ranked by Tranco popularity. The places come from the public domain awesome-submitlist catalog. A run that does not succeed is returned as an error with its run ID. Read-only; requires an APIFY_TOKEN and is billed per place row.",
     annotations: {
       title: "Build a list of places to launch a product",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,

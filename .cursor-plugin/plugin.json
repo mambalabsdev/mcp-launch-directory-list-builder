@@ -1,7 +1,7 @@
 {
   "name": "mcp-launch-directory-list-builder",
   "displayName": "Launch Directory List Builder",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MCP server for Launch Directory List Builder. Ranked, live checked list of startup directories, launch sites, newsletters, and communities to submit a product to. Runs on Apify. Clay-ready output.",
   "author": {
     "name": "Mamba Labs",

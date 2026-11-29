@@ -1,5 +1,7 @@
 # Launch Directory List Builder MCP Server
 
+[![Glama score](https://glama.ai/mcp/servers/mambalabsdev/mcp-launch-directory-list-builder/badges/score.svg)](https://glama.ai/mcp/servers/mambalabsdev/mcp-launch-directory-list-builder)
+
 An MCP server for the Mamba Labs Launch Directory List Builder actor on Apify. Describe what you are launching and get a ranked list of places to submit it, each checked live today.
 
 ## What's Inside

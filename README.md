@@ -1,6 +1,6 @@
 # Launch Directory List Builder MCP Server
 
-[![Glama score](https://glama.ai/mcp/servers/mambalabsdev/mcp-launch-directory-list-builder/badges/score.svg)](https://glama.ai/mcp/servers/mambalabsdev/mcp-launch-directory-list-builder)
+[![Glama score](https://glama.ai/mcp/servers/mambalabsdev/mcp-launch-directory-list-builder/badges/score.svg)](https://glama.ai/mcp/servers/mambalabsdev/mcp-launch-directory-list-builder) <a href="https://serverdex.io/server/com-mambabuilt-mcp-launch-directory-list-builder?utm_source=badge"><img src="https://serverdex.io/brand/badge.svg" alt="Launch Directory List Builder: listed on Serverdex" width="123" height="40" loading="lazy"></a>
 
 An MCP server for the Mamba Labs Launch Directory List Builder actor on Apify. Describe what you are launching and get a ranked list of places to submit it, each checked live today.
 

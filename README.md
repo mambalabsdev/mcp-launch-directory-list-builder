@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs Launch Directory List Builder actor on Apify. Describe what you are launching and get a ranked list of places to submit it, each checked live today.
 
+![Launch Directory List Builder output sample](docs/screenshots/launch-directory-list-builder.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
